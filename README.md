@@ -18,13 +18,15 @@
 <h3> I’m a Computer Science student who learns by building. I like experimenting with apps, games, and side projects that help me explore new ideas.</h3>
 <h3>Things I enjoy: </h3>
 
-🖥️ Working with Python and its libraries
+💻 Building creative and practical web applications
 
-🤖 Learning fundamentals & advanced topics
+🧠 Exploring AI, machine learning and emerging technologies
 
-🎮 Playing with game mechanics and interactive ideas
+🧪 Experimenting with simulations, interactive systems and unconventional ideas
 
-✏️ Collecting mechanical pencils (yes, it’s a hobby)
+🛠️ Turning everyday problems into interesting software projects
+
+✏️ Collecting mechanical pencils (yes, still a hobby)
 
 <br>
 
