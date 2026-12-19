@@ -1,7 +1,5 @@
 <h1>
-  <img src="github-header-banner.png" alt="header"><p></p>
   <img src="github-header-banner2.png" alt="header"><p></p>
-  <img src="github-header-banner3.png" alt="header"><p></p>
 
   <!-- Social badges -->
   <a href="https://discord.com/users/1085535786067316796">
