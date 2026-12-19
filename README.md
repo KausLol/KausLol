@@ -1,7 +1,10 @@
 <h1>
   <img src="headerFinal.png" alt="header"><p></p>
-  
+
   <!-- Social badges -->
+  <a href="https://discord.com/users/1085535786067316796">
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Discord/discord2.svg" alt="Discord">
+  </a>
   <a href="https://www.linkedin.com/in/kaustubh-shirke-7a5772332/">
     <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin3.svg" alt="LinkedIn">
   </a>
@@ -39,14 +42,18 @@
 [![Java](https://ziadoua.github.io/m3-Markdown-Badges/badges/Java/java2.svg)](https://www.java.com/)
 [![Python](https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python2.svg)](https://www.python.org/)
 [![JavaScript](https://ziadoua.github.io/m3-Markdown-Badges/badges/Javascript/javascript2.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![HTML5](https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html2.svg)](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
+[![TypeScript](https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript2.svg)](https://www.typescriptlang.org/)
+[![HTML5](https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html2.svg)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://ziadoua.github.io/m3-Markdown-Badges/badges/CSS/css2.svg)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![Sass](https://ziadoua.github.io/m3-Markdown-Badges/badges/Sass/sass2.svg)](https://sass-lang.com/)
 [![Bootstrap](https://ziadoua.github.io/m3-Markdown-Badges/badges/Bootstrap/bootstrap2.svg)](https://getbootstrap.com/)
+[![Tailwind CSS](https://ziadoua.github.io/m3-Markdown-Badges/badges/TailwindCSS/tailwindcss2.svg)](https://tailwindcss.com/)
 [![React](https://ziadoua.github.io/m3-Markdown-Badges/badges/React/react2.svg)](https://react.dev/)
+[![Next.js](https://ziadoua.github.io/m3-Markdown-Badges/badges/NextJS/nextjs2.svg)](https://nextjs.org/)
 [![Node.js](https://ziadoua.github.io/m3-Markdown-Badges/badges/NodeJS/nodejs2.svg)](https://nodejs.org/)
 [![Django](https://ziadoua.github.io/m3-Markdown-Badges/badges/Django/django2.svg)](https://www.djangoproject.com/)
 [![PostgreSQL](https://ziadoua.github.io/m3-Markdown-Badges/badges/PostgreSQL/postgresql2.svg)](https://www.postgresql.org/)
+[![SQLite](https://ziadoua.github.io/m3-Markdown-Badges/badges/SQLite/sqlite2.svg)](https://www.sqlite.org/)
 
 <h3>Tools & Design </h3>
 
