@@ -1,8 +1,6 @@
 <h1>
   <img src="github-header-banner2.png" alt="header"><p></p>
 
-https://ziadoua.github.io/m3-Markdown-Badges/badges/MyPortfolio/myportfolio2.svg
-
   <!-- Social badges -->
   <a href="https://kauslol.github.io">
     <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/MyPortfolio/myportfolio2.svg" alt="Portfolio">
